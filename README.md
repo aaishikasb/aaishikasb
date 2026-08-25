@@ -2,7 +2,7 @@
 
 ![Community, Code, Content](repository-assets/Banner.png "Community, Code, Content")
 
-I’m Aaishika, a **Product Manager** on **[Qualcomm](https://www.qualcomm.com/developer)**’s Developer Relations team. I design developer engagement programs, create practical [technical content](https://blogs.aaishika.com), and organize [community events](https://luma.com/user/aaishika). Originally from <img src="https://cdn-icons-png.flaticon.com/512/197/197419.png" width="13"/> Delhi, I’m now based in <img src="https://cdn-icons-png.flaticon.com/512/197/197484.png" width="13"/> San Francisco.
+I’m Aaishika, a **Product Manager** on **[Qualcomm](https://www.qualcomm.com/developer)**’s Developer Relations team. I design developer engagement programs, create practical [technical content](https://blogs.aaishika.com), and organize [community events](https://luma.com/user/aaishika). Originally from <img src="https://cdn-icons-png.flaticon.com/512/197/197419.png" width="13"/> **Delhi**, I’m now based in <img src="https://cdn-icons-png.flaticon.com/512/197/197484.png" width="13"/> **San Francisco**.
 
 My interests outside of tech: astronomy, cinematography, and ~~watching stray cats cause ruckus~~.
 
