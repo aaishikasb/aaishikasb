@@ -2,7 +2,7 @@
 
 ![Community, Code, Content](repository-assets/Banner.png "Community, Code, Content")
 
-I’m Aaishika, a **Product Manager** on **[Qualcomm](https://www.qualcomm.com/developer)**’s Developer Relations team. I design developer engagement programs, create practical [technical content](https://blogs.aaishika.com), and organize [community events](https://luma.com/user/aaishika). Originally from <img src="https://cdn-icons-png.flaticon.com/512/197/197419.png" width="13"/> **Delhi**, I’m now based in <img src="https://cdn-icons-png.flaticon.com/512/197/197484.png" width="13"/> **San Francisco**.
+I’m Aaishika, a **Product Manager** on **[Qualcomm](https://www.qualcomm.com/developer)**’s Developer Relations team. I design developer engagement programs, create practical [technical content](https://aaishika.com/writing), and organize [community events](https://luma.com/user/aaishika). Originally from <img src="https://cdn-icons-png.flaticon.com/512/197/197419.png" width="13"/> **Delhi**, I’m now based in <img src="https://cdn-icons-png.flaticon.com/512/197/197484.png" width="13"/> **San Francisco**.
 
 My interests outside of tech: astronomy, cinematography, and ~~watching stray cats cause ruckus~~.
 
@@ -10,10 +10,10 @@ My interests outside of tech: astronomy, cinematography, and ~~watching stray ca
 
 | Work | Type | Description |
 | --- | --- | --- |
-| [The slow death of open source in the age of AI agents](https://blogs.aaishika.com/death-of-oss) | Blog | AI Agents are here; but the bigger question is... Is Open-source ready? If so, why are maintainers starting to close the door? |
-| [The rise of XPUs: Exploring the hardware behind modern AI](https://blogs.aaishika.com/exploring-xpus) | Blog | A practical guide to XPUs, comparing CPUs, GPUs, TPUs, NPUs, DPUs, VPUs, ASICs, and FPGAs across modern AI workloads. |
-| [All the ways you can self-host an LLM: 7 options from a laptop to a GPU cluster](https://blogs.aaishika.com/self-hosting-llms) | Blog | Compare options for self-hosting LLMs locally, on GPUs, in containers, at the edge, and across cloud or on-prem infrastructure. |
-| [Personal blog](https://blogs.aaishika.com/) | Publication | My opinionanted writing about AI, developer tools, cloud infrastructure, open source, and community. |
+| [The slow death of open source in the age of AI agents](https://aaishika.com/writing/death-of-oss) | Blog | AI Agents are here; but the bigger question is... Is Open-source ready? If so, why are maintainers starting to close the door? |
+| [The rise of XPUs: Exploring the hardware behind modern AI](https://aaishika.com/writing/exploring-xpus) | Blog | A practical guide to XPUs, comparing CPUs, GPUs, TPUs, NPUs, DPUs, VPUs, ASICs, and FPGAs across modern AI workloads. |
+| [All the ways you can self-host an LLM: 7 options from a laptop to a GPU cluster](https://aaishika.com/writing/self-hosting-llms) | Blog | Compare options for self-hosting LLMs locally, on GPUs, in containers, at the edge, and across cloud or on-prem infrastructure. |
+| [Personal blog](https://aaishika.com/writing) | Publication | My opinionated writing about AI, developer tools, cloud infrastructure, open source, and community. |
 | [Community events](https://luma.com/user/aaishika) | Events | Events I’ve organized around community, code, and content. |
 
 ## 🤯 Stack and Tools
@@ -52,9 +52,9 @@ My interests outside of tech: astronomy, cinematography, and ~~watching stray ca
 
 ## 📱 Get in Touch
 
-Want to collaborate on developer education, community programs, or technical content? Connect with me on LinkedIn and X (formerly Twitter), read my latest writing, or follow along on YouTube.
+Want to collaborate on developer education, community programs, or technical content? Connect with me on LinkedIn and X (formerly Twitter), read my latest writing, or follow along on YouTube and Instagram.
 
-[![X](https://img.shields.io/badge/X-@aaishika-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://twitter.com/aaishika) [![LinkedIn](https://img.shields.io/badge/linkedin-in/aaishika-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aaishika/) [![Blog](https://img.shields.io/badge/Blog-Read_my_writing-2962FF?style=for-the-badge&logo=rss&logoColor=white)](https://blogs.aaishika.com/) [![YouTube](https://img.shields.io/badge/YouTube-@aaishika-%23FF0000.svg?&style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/@Aaishika)
+[![X](https://img.shields.io/badge/X-@aaishika-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://twitter.com/aaishika) [![LinkedIn](https://img.shields.io/badge/linkedin-in/aaishika-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aaishika/) [![Blog](https://img.shields.io/badge/Blog-Read_my_writing-2962FF?style=for-the-badge&logo=rss&logoColor=white)](https://aaishika.com/writing) [![YouTube](https://img.shields.io/badge/YouTube-@aaishika-%23FF0000.svg?&style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/@Aaishika) [![Instagram @aaishika.irl](https://img.shields.io/badge/Instagram-@aaishika.irl-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/aaishika.irl/)
 
 ### Thanks for stopping by! 👋
 
