@@ -1,8 +1,1 @@
-Can you clean up files that are no longer being used and run [@Ponytail](plugin://ponytail@ponytail) real quick while you're at it?
-
----
-
-While you're at it, please also address the following:
-
-1. README: fix the "opinionanted" typo and point the blog links to `aaishika.com/writing`.
-2. Social links: add Instagram (@aaishika.irl)
+Can we put .codex and .entire in git ignore? Also I don't need the ISSUE_TEMPLATES anymore
